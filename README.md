@@ -53,4 +53,4 @@
 
 - [AI Agent 学习系统](https://github.com/justlearner010/jay-ai-agent-learning-system)
 - [first-CLI 文本工具](https://github.com/justlearner010/jay-first-cli-text-tool)
-- 历史路线归档链接将在旧仓库完成改名后补充。
+- [历史路线归档](https://github.com/justlearner010/jay-ai-agent-roadmap-archive)

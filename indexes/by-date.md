@@ -42,12 +42,13 @@
 
 ## 算法
 
-- [001-two-sum](../algorithms/001-two-sum.md)
-- [002-contains-duplicate](../algorithms/002-contains-duplicate.md)
-- [003-valid-anagram](../algorithms/003-valid-anagram.md)
-- [004-ransom-note](../algorithms/004-ransom-note.md)
-- [005-group-anagrams](../algorithms/005-group-anagrams.md)
-- [006-top-k-frequent-elements](../algorithms/006-top-k-frequent-elements.md)
+- [面试算法模式库](../algorithms/README.md)
+- [001-two-sum](../algorithms/problems/hash-map/001-two-sum.md)
+- [002-contains-duplicate](../algorithms/problems/hash-map/002-contains-duplicate.md)
+- [003-valid-anagram](../algorithms/problems/hash-map/003-valid-anagram.md)
+- [004-ransom-note](../algorithms/problems/hash-map/004-ransom-note.md)
+- [005-group-anagrams](../algorithms/problems/hash-map/005-group-anagrams.md)
+- [006-top-k-frequent-elements](../algorithms/problems/hash-map/006-top-k-frequent-elements.md)
 
 ## 周复盘
 

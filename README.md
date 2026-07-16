@@ -16,6 +16,7 @@
 - [`indexes/by-date.md`](indexes/by-date.md)：按日期浏览。
 - `python/`：语言基础与工程工具。
 - `testing/`：pytest、fixture、mock 与测试结构。
+- [`testing/pytest-source-study/`](testing/pytest-source-study/)：pytest 源码阅读与开源协作训练。
 - `ai-engineering/`：RAG、Mock LLM 与 OpenAI API 等内容。
 - `web/typescript/`：前端类型系统学习记录。
 - `algorithms/`：6 篇已有内容的算法笔记。

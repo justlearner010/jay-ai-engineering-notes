@@ -2,6 +2,8 @@
 
 知识笔记按日期排序；算法笔记和周复盘没有统一的源日期前缀，单独列出。
 
+- 2026-07-16 · [Pytest 源码学习与开源协作训练](../testing/pytest-source-study/README.md)
+
 - 2026-05-21 · [2026-05-21笔记：Python文件读取](../python/basics/2026-05-21%E7%AC%94%E8%AE%B0%EF%BC%9APython%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96.md)
 - 2026-05-22 · [2026-05-22笔记：Python I O文件读取](../python/basics/2026-05-22%E7%AC%94%E8%AE%B0%EF%BC%9APython%20I%20O%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96.md)
 - 2026-05-23 · [2026-05-23 笔记：python数据结构基础](../python/basics/2026-05-23%20%E7%AC%94%E8%AE%B0%EF%BC%9Apython%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%9F%BA%E7%A1%80.md)

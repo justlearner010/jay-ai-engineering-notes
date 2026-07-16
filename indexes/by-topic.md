@@ -31,7 +31,9 @@
 - [2026-06-08笔记：pathlib](../python/tooling/2026-06-08%E7%AC%94%E8%AE%B0%EF%BC%9Apathlib.md)
 - [2026-06-09笔记：tmp_path](../python/tooling/2026-06-09%E7%AC%94%E8%AE%B0%EF%BC%9Atmp_path.md)
 
-## 测试（7）
+## 测试（8）
+
+- [Pytest 源码学习与开源协作训练](../testing/pytest-source-study/README.md)
 
 - [2026-05-28笔记：pytest.ini的用法](../testing/2026-05-28%E7%AC%94%E8%AE%B0%EF%BC%9Apytest.ini%E7%9A%84%E7%94%A8%E6%B3%95.md)
 - [2026-05-29笔记：pytest.ini的设置](../testing/2026-05-29%E7%AC%94%E8%AE%B0%EF%BC%9Apytest.ini%E7%9A%84%E8%AE%BE%E7%BD%AE.md)
